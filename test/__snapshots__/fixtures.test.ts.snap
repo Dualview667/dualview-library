@@ -1,0 +1,4629 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`recorded testnet transactions > change-trust: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [],
+  "createdAt": 1797412654,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "100",
+      "topics": [
+        "fee",
+        "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "100",
+    "max": "1000000",
+  },
+  "feeSource": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+  "hash": "eabc89d25fd93506507ba88f187a962bf1e62b0b3e9a99e2f860b6ae43d22590",
+  "ledger": 6277800,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "da266c02",
+  ],
+  "source": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+  "state": [
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100014999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100014999900",
+        "ext": "v0",
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894208",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "0",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": null,
+      "change": "created",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100014999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100014999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "details": {
+        "limit": "9223372036854775807",
+        "line": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "index": 0,
+      "kind": "classic",
+      "resultCode": "success",
+      "source": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      "summary": "Set trustline for DVUSD",
+      "type": "change_trust",
+    },
+  ],
+  "successful": true,
+  "trustlines": [
+    {
+      "account": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "byContract": false,
+      "change": "created",
+    },
+  ],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > classic-payment: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [
+    {
+      "after": "99984999900",
+      "asset": "native",
+      "before": "99999999900",
+      "delta": "-15000000",
+      "holder": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "source": "ledger",
+    },
+    {
+      "after": "100015000000",
+      "asset": "native",
+      "before": "100000000000",
+      "delta": "15000000",
+      "holder": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412649,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "100",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "15000000",
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "native",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "100",
+    "max": "1000000",
+  },
+  "feeSource": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "hash": "0408d5422f08163d9f9c835496c58d801deaf8789dc914c7d1454f26444d36f9",
+  "ledger": 6277799,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "5c73ed9c",
+  ],
+  "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "state": [
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99999999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277799,
+                    "seq_time": "1797412649",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99999999900",
+        "ext": "v0",
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894208",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99984999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277799,
+                    "seq_time": "1797412649",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99999999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277799,
+                    "seq_time": "1797412649",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100015000000",
+        "ext": "v0",
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894208",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100000000000",
+        "ext": "v0",
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894208",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "details": {
+        "amount": "15000000",
+        "asset": "native",
+        "destination": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "index": 0,
+      "kind": "classic",
+      "resultCode": "success",
+      "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "summary": "Pay 1.5 XLM to GCMF…FJ4M",
+      "type": "payment",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > contract-auth: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [
+    {
+      "address": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "credentials": "address_v2",
+      "invocation": {
+        "args": [
+          "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+          "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+          "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+          "30000000",
+        ],
+        "contractId": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+        "functionName": "relay",
+        "subInvocations": [
+          {
+            "args": [
+              "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+              "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+              "30000000",
+            ],
+            "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+            "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+            "functionName": "transfer",
+            "subInvocations": [],
+            "type": "contract_fn",
+          },
+        ],
+        "type": "contract_fn",
+      },
+      "nonce": "1601704187780354702",
+      "operationIndex": 0,
+      "signatureExpirationLedger": 6277916,
+      "signed": true,
+    },
+  ],
+  "balances": [
+    {
+      "after": "130000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "100000000",
+      "delta": "30000000",
+      "holder": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      "source": "ledger",
+    },
+    {
+      "after": "4720000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "4750000000",
+      "delta": "-30000000",
+      "holder": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412739,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "17682",
+      "topics": [
+        "fee",
+        "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "data": "30000000",
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-5107",
+      "topics": [
+        "fee",
+        "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "12575",
+    "max": "1017582",
+    "resource": {
+      "charged": {
+        "nonRefundable": "10454",
+        "refundable": "2021",
+        "rent": "1366",
+      },
+      "diskReadBytes": 392,
+      "instructions": 1398110,
+      "readOnlyEntries": 4,
+      "readWriteEntries": 3,
+      "resourceFee": "17582",
+      "writeBytes": 324,
+    },
+  },
+  "feeSource": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+  "hash": "24964d5914963edda9149a8772cad90f5740e339ab5332e6c794fb0fac35d2d1",
+  "ledger": 6277817,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "250f8ede",
+  ],
+  "source": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+  "state": [
+    {
+      "after": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "balance": "100099981918",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277817,
+                    "seq_time": "1797412739",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "900000000",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 2,
+        "seq_num": "26962937100894211",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "balance": "100099981918",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277804,
+                    "seq_time": "1797412674",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "900000000",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 2,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      },
+    },
+    {
+      "after": {
+        "contract": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "durability": "temporary",
+        "ext": "v0",
+        "key": {
+          "ledger_key_nonce": {
+            "nonce": "1601704187780354702",
+          },
+        },
+        "val": "void",
+      },
+      "before": null,
+      "change": "created",
+      "contractId": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "durability": "temporary",
+      "entryType": "contract_data",
+      "key": {
+        "contract": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "durability": "temporary",
+        "key": {
+          "ledger_key_nonce": {
+            "nonce": "1601704187780354702",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "130000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "100000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "change": "updated",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "key_hash": "a02b3ad44c4ecd22c9584704ef1e36b13c2d9af2b1acf28aed2b253892aaaeb4",
+        "live_until_ledger_seq": 6278536,
+      },
+      "before": null,
+      "change": "created",
+      "entryType": "ttl",
+      "key": {
+        "key_hash": "a02b3ad44c4ecd22c9584704ef1e36b13c2d9af2b1acf28aed2b253892aaaeb4",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "4720000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "4750000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "change": "updated",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "args": [
+        "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "30000000",
+      ],
+      "calls": [
+        {
+          "args": [
+            "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+            "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+            "30000000",
+          ],
+          "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          "calls": [],
+          "completed": true,
+          "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+          "functionName": "transfer",
+          "returnValue": null,
+        },
+      ],
+      "contractId": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+      "functionName": "relay",
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": "30000000",
+      "source": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      "summary": "Invoke relay",
+      "type": "invoke_contract",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > create-contract: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [
+    {
+      "address": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "credentials": "source_account",
+      "invocation": {
+        "args": [],
+        "functionName": "create_contract",
+        "subInvocations": [],
+        "type": "create_contract",
+      },
+      "operationIndex": 0,
+      "signed": false,
+    },
+  ],
+  "balances": [],
+  "createdAt": 1797412714,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "59447",
+      "topics": [
+        "fee",
+        "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-11496",
+      "topics": [
+        "fee",
+        "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "47951",
+    "max": "1059347",
+    "resource": {
+      "charged": {
+        "nonRefundable": "3236",
+        "refundable": "44615",
+        "rent": "44517",
+      },
+      "diskReadBytes": 0,
+      "instructions": 588154,
+      "readOnlyEntries": 1,
+      "readWriteEntries": 1,
+      "resourceFee": "59347",
+      "writeBytes": 104,
+    },
+  },
+  "feeSource": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+  "hash": "f85099ed189519a1e9057e5f4615d5172e6489203a704783939858776675de0f",
+  "ledger": 6277812,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "84b8c1b8",
+  ],
+  "source": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+  "state": [
+    {
+      "after": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "balance": "99999729326",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277812,
+                    "seq_time": "1797412714",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894212",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "balance": "99999729326",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277811,
+                    "seq_time": "1797412709",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894211",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      },
+    },
+    {
+      "after": {
+        "key_hash": "b1e7bf503612ced4575143f7c6ad0a26ca2204c36c4b375d017246985a89ed84",
+        "live_until_ledger_seq": 6398771,
+      },
+      "before": null,
+      "change": "created",
+      "entryType": "ttl",
+      "key": {
+        "key_hash": "b1e7bf503612ced4575143f7c6ad0a26ca2204c36c4b375d017246985a89ed84",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "contract": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+        "durability": "persistent",
+        "ext": "v0",
+        "key": "ledger_key_contract_instance",
+        "val": {
+          "contract_instance": {
+            "executable": {
+              "wasm": "29ee7074580dd8f068901a7522229bb0f401ae9dbb29708293af3b96797e4896",
+            },
+            "storage": null,
+          },
+        },
+      },
+      "before": null,
+      "change": "created",
+      "contractId": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+      "durability": "persistent",
+      "entryType": "contract_data",
+      "key": {
+        "contract": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+        "durability": "persistent",
+        "key": "ledger_key_contract_instance",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "args": [],
+      "calls": [
+        {
+          "args": [],
+          "calls": [],
+          "completed": true,
+          "contractId": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+          "functionName": "__constructor",
+          "returnValue": null,
+        },
+      ],
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+      "source": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "summary": "Create contract",
+      "type": "create_contract",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > extend-ttl: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [],
+  "createdAt": 1797412749,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "163362",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-25322",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "138040",
+    "max": "1163262",
+    "resource": {
+      "charged": {
+        "nonRefundable": "1153",
+        "refundable": "136787",
+        "rent": "136787",
+      },
+      "diskReadBytes": 0,
+      "instructions": 0,
+      "readOnlyEntries": 1,
+      "readWriteEntries": 0,
+      "resourceFee": "163262",
+      "writeBytes": 0,
+    },
+  },
+  "feeSource": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "hash": "66c2260d741863adac11fa0bcb2a98a99f3cf67ba66ddd72ffe2c77ae3decd3a",
+  "ledger": 6277819,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "5c73ed9c",
+  ],
+  "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "state": [
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99844421382",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277819,
+                    "seq_time": "1797412749",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894218",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99844421382",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277818,
+                    "seq_time": "1797412744",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894217",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+    {
+      "after": {
+        "key_hash": "b1e7bf503612ced4575143f7c6ad0a26ca2204c36c4b375d017246985a89ed84",
+        "live_until_ledger_seq": 6777819,
+      },
+      "before": {
+        "key_hash": "b1e7bf503612ced4575143f7c6ad0a26ca2204c36c4b375d017246985a89ed84",
+        "live_until_ledger_seq": 6398771,
+      },
+      "change": "updated",
+      "entryType": "ttl",
+      "key": {
+        "key_hash": "b1e7bf503612ced4575143f7c6ad0a26ca2204c36c4b375d017246985a89ed84",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "details": {
+        "ext": "v0",
+        "extend_to": 500000,
+      },
+      "index": 0,
+      "kind": "classic",
+      "resultCode": "success",
+      "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "summary": "Extend TTL to 500000 ledgers",
+      "type": "extend_footprint_ttl",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > failed-payment: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [],
+  "createdAt": 1797412684,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "100",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "100",
+    "max": "1000000",
+  },
+  "feeSource": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "hash": "42d88a08503e0a3b24a3c2fdabbaf425acb5a5f80b00e963bb072f1af183f27d",
+  "ledger": 6277806,
+  "resultCode": "tx_failed",
+  "signatureHints": [
+    "5c73ed9c",
+  ],
+  "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "state": [
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99884999600",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277806,
+                    "seq_time": "1797412684",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894212",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99884999600",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277805,
+                    "seq_time": "1797412679",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894211",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+  ],
+  "steps": [
+    {
+      "details": {
+        "amount": "10000000000000",
+        "asset": "native",
+        "destination": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "index": 0,
+      "kind": "classic",
+      "resultCode": "underfunded",
+      "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "summary": "Pay 1000000 XLM to GCMF…FJ4M",
+      "type": "payment",
+    },
+  ],
+  "successful": false,
+  "trustlines": [],
+  "warnings": [
+    "The transaction failed, so its operations changed nothing. The fee was still charged.",
+  ],
+}
+`;
+
+exports[`recorded testnet transactions > fee-bump: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [
+    {
+      "after": "99854999500",
+      "asset": "native",
+      "before": "99864999500",
+      "delta": "-10000000",
+      "holder": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "source": "ledger",
+    },
+    {
+      "after": "100044999900",
+      "asset": "native",
+      "before": "100034999900",
+      "delta": "10000000",
+      "holder": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412694,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "200",
+      "topics": [
+        "fee",
+        "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "10000000",
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "native",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "200",
+    "max": "200000",
+  },
+  "feeSource": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+  "hash": "724ac4e54e51fdcbadfabcce442226d49379e18cdf5c02e109ffc56522e9c733",
+  "innerHash": "5ce2b7606c7e0108146f04dfe972db2ae1429224e2a686d83e88b4025d1273a4",
+  "ledger": 6277808,
+  "resultCode": "tx_fee_bump_inner_success",
+  "signatureHints": [
+    "250f8ede",
+    "5c73ed9c",
+  ],
+  "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "state": [
+    {
+      "after": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "balance": "100099999600",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277804,
+                    "seq_time": "1797412674",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "900000000",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 2,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "balance": "100099999600",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277804,
+                    "seq_time": "1797412674",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "900000000",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 2,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99864999500",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277808,
+                    "seq_time": "1797412694",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894214",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99864999500",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277807,
+                    "seq_time": "1797412689",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894213",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99854999500",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277808,
+                    "seq_time": "1797412694",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894214",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99864999500",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277808,
+                    "seq_time": "1797412694",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894214",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100044999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100034999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "details": {
+        "amount": "10000000",
+        "asset": "native",
+        "destination": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "index": 0,
+      "kind": "classic",
+      "resultCode": "success",
+      "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "summary": "Pay 1 XLM to GCMF…FJ4M",
+      "type": "payment",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > muxed-contract-transfer: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [
+    {
+      "address": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "credentials": "source_account",
+      "invocation": {
+        "args": [
+          "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+          "WB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEAAAAAAAAAAABE56S",
+          "1000000",
+        ],
+        "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "functionName": "transfer",
+        "subInvocations": [],
+        "type": "contract_fn",
+      },
+      "operationIndex": 0,
+      "signed": false,
+    },
+  ],
+  "balances": [
+    {
+      "after": "251000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "250000000",
+      "delta": "1000000",
+      "holder": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+      "source": "ledger",
+    },
+    {
+      "after": "4719000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "4720000000",
+      "delta": "-1000000",
+      "holder": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412744,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "11657",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "data": {
+        "amount": "1000000",
+        "to_muxed_id": "9",
+      },
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+        "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-4916",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "6741",
+    "max": "1011557",
+    "resource": {
+      "charged": {
+        "nonRefundable": "5889",
+        "refundable": "752",
+        "rent": "0",
+      },
+      "diskReadBytes": 124,
+      "instructions": 303494,
+      "readOnlyEntries": 1,
+      "readWriteEntries": 2,
+      "resourceFee": "11557",
+      "writeBytes": 348,
+    },
+  },
+  "feeSource": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "hash": "9bb66d668ea7729e794105a6be56fb7fdd7307b91b1d24005e64f1eaf2e77bb3",
+  "ledger": 6277818,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "5c73ed9c",
+  ],
+  "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "state": [
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99844579828",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277818,
+                    "seq_time": "1797412744",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894217",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99844579828",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277813,
+                    "seq_time": "1797412719",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894216",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+    {
+      "after": {
+        "contract": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "durability": "persistent",
+        "ext": "v0",
+        "key": {
+          "vec": [
+            {
+              "symbol": "Balance",
+            },
+            {
+              "address": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+            },
+          ],
+        },
+        "val": {
+          "map": [
+            {
+              "key": {
+                "symbol": "amount",
+              },
+              "val": {
+                "i128": "251000000",
+              },
+            },
+            {
+              "key": {
+                "symbol": "authorized",
+              },
+              "val": {
+                "bool": true,
+              },
+            },
+            {
+              "key": {
+                "symbol": "clawback",
+              },
+              "val": {
+                "bool": false,
+              },
+            },
+          ],
+        },
+      },
+      "before": {
+        "contract": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "durability": "persistent",
+        "ext": "v0",
+        "key": {
+          "vec": [
+            {
+              "symbol": "Balance",
+            },
+            {
+              "address": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+            },
+          ],
+        },
+        "val": {
+          "map": [
+            {
+              "key": {
+                "symbol": "amount",
+              },
+              "val": {
+                "i128": "250000000",
+              },
+            },
+            {
+              "key": {
+                "symbol": "authorized",
+              },
+              "val": {
+                "bool": true,
+              },
+            },
+            {
+              "key": {
+                "symbol": "clawback",
+              },
+              "val": {
+                "bool": false,
+              },
+            },
+          ],
+        },
+      },
+      "change": "updated",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "durability": "persistent",
+      "entryType": "contract_data",
+      "key": {
+        "contract": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "durability": "persistent",
+        "key": {
+          "vec": [
+            {
+              "symbol": "Balance",
+            },
+            {
+              "address": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+            },
+          ],
+        },
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "4719000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "4720000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "change": "updated",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "args": [
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "WB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEAAAAAAAAAAABE56S",
+        "1000000",
+      ],
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "calls": [],
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "functionName": "transfer",
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": null,
+      "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "summary": "Invoke transfer",
+      "type": "invoke_contract",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [
+    "Contract CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU received DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH. Contracts hold asset balances in contract data, without a trustline.",
+  ],
+}
+`;
+
+exports[`recorded testnet transactions > muxed-payment: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [
+    {
+      "after": "99864999500",
+      "asset": "native",
+      "before": "99884999500",
+      "delta": "-20000000",
+      "holder": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "source": "ledger",
+    },
+    {
+      "after": "100034999900",
+      "asset": "native",
+      "before": "100014999900",
+      "delta": "20000000",
+      "holder": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412689,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "100",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": {
+        "amount": "20000000",
+        "to_muxed_id": "42",
+      },
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "native",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "100",
+    "max": "1000",
+  },
+  "feeSource": "MA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYAAAAAAAAAAAA5GNQ",
+  "hash": "781f35a4f104063ff1f173ceee1fc868bb8cec83b262ce2d464e2b18f1d3a76f",
+  "ledger": 6277807,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "5c73ed9c",
+  ],
+  "source": "MA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYAAAAAAAAAAAA5GNQ",
+  "state": [
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99884999500",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277807,
+                    "seq_time": "1797412689",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894213",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99884999500",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277806,
+                    "seq_time": "1797412684",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894212",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99864999500",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277807,
+                    "seq_time": "1797412689",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894213",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99884999500",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277807,
+                    "seq_time": "1797412689",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894213",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100034999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100014999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "details": {
+        "amount": "20000000",
+        "asset": "native",
+        "destination": "MCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAEAAAAAAAAAAAFKJHO",
+      },
+      "index": 0,
+      "kind": "classic",
+      "resultCode": "success",
+      "source": "MA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYAAAAAAAAAAAA5GNQ",
+      "summary": "Pay 2 XLM to MCMF…KJHO",
+      "type": "payment",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > path-payment: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [
+    {
+      "after": "9900000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "10000000000",
+      "delta": "-100000000",
+      "holder": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      "source": "ledger",
+    },
+    {
+      "after": "100099999800",
+      "asset": "native",
+      "before": "99999999800",
+      "delta": "100000000",
+      "holder": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      "source": "ledger",
+    },
+    {
+      "after": "100000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "0",
+      "delta": "100000000",
+      "holder": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      "source": "ledger",
+    },
+    {
+      "after": "99884999700",
+      "asset": "native",
+      "before": "99984999700",
+      "delta": "-100000000",
+      "holder": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412679,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "100",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "100000000",
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "native",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "data": "100000000",
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "data": "100000000",
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "100",
+    "max": "1000000",
+  },
+  "feeSource": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "hash": "6ec40dcdedc6b23fe98ac0af1a38d25ecd8f5059b23be6aaccb2ad50efdf34a0",
+  "ledger": 6277805,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "5c73ed9c",
+  ],
+  "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "state": [
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99984999700",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277805,
+                    "seq_time": "1797412679",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894211",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99984999700",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277801,
+                    "seq_time": "1797412659",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "9900000000",
+        "ext": {
+          "v1": {
+            "ext": "v0",
+            "liabilities": {
+              "buying": "0",
+              "selling": "900000000",
+            },
+          },
+        },
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "10000000000",
+        "ext": {
+          "v1": {
+            "ext": "v0",
+            "liabilities": {
+              "buying": "0",
+              "selling": "1000000000",
+            },
+          },
+        },
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "change": "updated",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "balance": "100099999800",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277804,
+                    "seq_time": "1797412674",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "900000000",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 2,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "balance": "99999999800",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277804,
+                    "seq_time": "1797412674",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "1000000000",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 2,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "amount": "900000000",
+        "buying": "native",
+        "ext": "v0",
+        "flags": 0,
+        "offer_id": "1285565",
+        "price": {
+          "d": 1,
+          "n": 1,
+        },
+        "seller_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "selling": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "before": {
+        "amount": "1000000000",
+        "buying": "native",
+        "ext": "v0",
+        "flags": 0,
+        "offer_id": "1285565",
+        "price": {
+          "d": 1,
+          "n": 1,
+        },
+        "seller_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+        "selling": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "change": "updated",
+      "entryType": "offer",
+      "key": {
+        "offer_id": "1285565",
+        "seller_id": "GBASK75XV3BA76BPG6ABHGBG2TXFBP63BMH5BKU37NLT53ZFB6HN5PJC",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "100000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "0",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "change": "updated",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99884999700",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277805,
+                    "seq_time": "1797412679",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894211",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99984999700",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277805,
+                    "seq_time": "1797412679",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894211",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "details": {
+        "dest_asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "dest_min": "90000000",
+        "destination": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "path": [],
+        "send_amount": "100000000",
+        "send_asset": "native",
+      },
+      "index": 0,
+      "kind": "classic",
+      "resultCode": "success",
+      "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "summary": "Send 10 XLM, receive at least 9 DVUSD",
+      "type": "path_payment_strict_send",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > sac-burn: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [
+    {
+      "address": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      "credentials": "source_account",
+      "invocation": {
+        "args": [
+          "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+          "4000000",
+        ],
+        "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "functionName": "burn",
+        "subInvocations": [],
+        "type": "contract_fn",
+      },
+      "operationIndex": 0,
+      "signed": false,
+    },
+  ],
+  "balances": [
+    {
+      "after": "6000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "10000000",
+      "delta": "-4000000",
+      "holder": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412734,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "9519",
+      "topics": [
+        "fee",
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "data": "4000000",
+      "operationIndex": 0,
+      "topics": [
+        "burn",
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-4878",
+      "topics": [
+        "fee",
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "4641",
+    "max": "1009419",
+    "resource": {
+      "charged": {
+        "nonRefundable": "4042",
+        "refundable": "499",
+        "rent": "0",
+      },
+      "diskReadBytes": 124,
+      "instructions": 203477,
+      "readOnlyEntries": 1,
+      "readWriteEntries": 1,
+      "resourceFee": "9419",
+      "writeBytes": 124,
+    },
+  },
+  "feeSource": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+  "hash": "51e1a3bdc6aee4616bf63c4595b94bf0f1a5f3ca8cf95eb89db81c50e7da3967",
+  "ledger": 6277816,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "fdfb189b",
+  ],
+  "source": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+  "state": [
+    {
+      "after": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "balance": "99999983312",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277816,
+                    "seq_time": "1797412734",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "balance": "99999983312",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277814,
+                    "seq_time": "1797412724",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "6000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "10000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "change": "updated",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "args": [
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "4000000",
+      ],
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "calls": [],
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "functionName": "burn",
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": null,
+      "source": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      "summary": "Invoke burn",
+      "type": "invoke_contract",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > sac-deploy: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [],
+  "createdAt": 1797412704,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "242633",
+      "topics": [
+        "fee",
+        "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-35447",
+      "topics": [
+        "fee",
+        "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "207186",
+    "max": "1242533",
+    "resource": {
+      "charged": {
+        "nonRefundable": "2797",
+        "refundable": "204289",
+        "rent": "204191",
+      },
+      "diskReadBytes": 0,
+      "instructions": 177793,
+      "readOnlyEntries": 0,
+      "readWriteEntries": 1,
+      "resourceFee": "242533",
+      "writeBytes": 488,
+    },
+  },
+  "feeSource": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+  "hash": "24e060009400cf300e065cb3ed442092644e24c8c5022fbef11682c5179590a4",
+  "ledger": 6277810,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "84b8c1b8",
+  ],
+  "source": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+  "state": [
+    {
+      "after": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "balance": "99999757167",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277810,
+                    "seq_time": "1797412704",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "balance": "99999757167",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277803,
+                    "seq_time": "1797412669",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      },
+    },
+    {
+      "after": {
+        "key_hash": "fad4ac96d4f26f40c1dbb49652a671170451dfaebb407310da2b378991e3cc16",
+        "live_until_ledger_seq": 6398769,
+      },
+      "before": null,
+      "change": "created",
+      "entryType": "ttl",
+      "key": {
+        "key_hash": "fad4ac96d4f26f40c1dbb49652a671170451dfaebb407310da2b378991e3cc16",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "contract": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "durability": "persistent",
+        "ext": "v0",
+        "key": "ledger_key_contract_instance",
+        "val": {
+          "contract_instance": {
+            "executable": "stellar_asset",
+            "storage": [
+              {
+                "key": {
+                  "symbol": "METADATA",
+                },
+                "val": {
+                  "map": [
+                    {
+                      "key": {
+                        "symbol": "decimal",
+                      },
+                      "val": {
+                        "u32": 7,
+                      },
+                    },
+                    {
+                      "key": {
+                        "symbol": "name",
+                      },
+                      "val": {
+                        "string": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+                      },
+                    },
+                    {
+                      "key": {
+                        "symbol": "symbol",
+                      },
+                      "val": {
+                        "string": "DVUSD",
+                      },
+                    },
+                  ],
+                },
+              },
+              {
+                "key": {
+                  "vec": [
+                    {
+                      "symbol": "Admin",
+                    },
+                  ],
+                },
+                "val": {
+                  "address": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+                },
+              },
+              {
+                "key": {
+                  "vec": [
+                    {
+                      "symbol": "AssetInfo",
+                    },
+                  ],
+                },
+                "val": {
+                  "vec": [
+                    {
+                      "symbol": "AlphaNum12",
+                    },
+                    {
+                      "map": [
+                        {
+                          "key": {
+                            "symbol": "asset_code",
+                          },
+                          "val": {
+                            "string": "DVUSD\\0\\0\\0\\0\\0\\0\\0",
+                          },
+                        },
+                        {
+                          "key": {
+                            "symbol": "issuer",
+                          },
+                          "val": {
+                            "bytes": "51693e729c3f8677be1c39ad8ad12f5bb8ae34ca91ebacb64c0b775684b8c1b8",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+              },
+            ],
+          },
+        },
+      },
+      "before": null,
+      "change": "created",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "durability": "persistent",
+      "entryType": "contract_data",
+      "key": {
+        "contract": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "durability": "persistent",
+        "key": "ledger_key_contract_instance",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "args": [],
+      "calls": [
+        {
+          "args": [
+            "000000024456555344000000000000000000000051693e729c3f8677be1c39ad8ad12f5bb8ae34ca91ebacb64c0b775684b8c1b8",
+          ],
+          "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          "calls": [],
+          "completed": true,
+          "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+          "functionName": "init_asset",
+          "returnValue": null,
+        },
+      ],
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "source": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "summary": "Deploy Stellar Asset Contract",
+      "type": "create_contract",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > sac-mint: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [
+    {
+      "address": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "credentials": "source_account",
+      "invocation": {
+        "args": [
+          "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+          "10000000",
+        ],
+        "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "functionName": "mint",
+        "subInvocations": [],
+        "type": "contract_fn",
+      },
+      "operationIndex": 0,
+      "signed": false,
+    },
+  ],
+  "balances": [
+    {
+      "after": "10000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "0",
+      "delta": "10000000",
+      "holder": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412729,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "9518",
+      "topics": [
+        "fee",
+        "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "data": "10000000",
+      "operationIndex": 0,
+      "topics": [
+        "mint",
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-4878",
+      "topics": [
+        "fee",
+        "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "4640",
+    "max": "1009418",
+    "resource": {
+      "charged": {
+        "nonRefundable": "4041",
+        "refundable": "499",
+        "rent": "0",
+      },
+      "diskReadBytes": 124,
+      "instructions": 201924,
+      "readOnlyEntries": 1,
+      "readWriteEntries": 1,
+      "resourceFee": "9418",
+      "writeBytes": 124,
+    },
+  },
+  "feeSource": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+  "hash": "ea124a2e3cc769a91ba74a92dcf5c0a0e5b6c1f34125d6098005e0f3a27174c2",
+  "ledger": 6277815,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "84b8c1b8",
+  ],
+  "source": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+  "state": [
+    {
+      "after": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "balance": "99999731304",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277815,
+                    "seq_time": "1797412729",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894213",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "balance": "99999731304",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277812,
+                    "seq_time": "1797412714",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894212",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "10000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "0",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "change": "updated",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "args": [
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "10000000",
+      ],
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "calls": [],
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "functionName": "mint",
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": null,
+      "source": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "summary": "Invoke mint",
+      "type": "invoke_contract",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > sac-transfer-to-contract: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [
+    {
+      "address": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "credentials": "source_account",
+      "invocation": {
+        "args": [
+          "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+          "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+          "250000000",
+        ],
+        "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "functionName": "transfer",
+        "subInvocations": [],
+        "type": "contract_fn",
+      },
+      "operationIndex": 0,
+      "signed": false,
+    },
+  ],
+  "balances": [
+    {
+      "after": "250000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "0",
+      "delta": "250000000",
+      "holder": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+      "source": "ledger",
+    },
+    {
+      "after": "4750000000",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "before": "5000000000",
+      "delta": "-250000000",
+      "holder": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412719,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "472878",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "data": "250000000",
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+        "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-64963",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "407915",
+    "max": "1472778",
+    "resource": {
+      "charged": {
+        "nonRefundable": "6750",
+        "refundable": "401065",
+        "rent": "400459",
+      },
+      "diskReadBytes": 268,
+      "instructions": 292758,
+      "readOnlyEntries": 2,
+      "readWriteEntries": 2,
+      "resourceFee": "472778",
+      "writeBytes": 348,
+    },
+  },
+  "feeSource": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "hash": "632937d49d8cd5575b63f89c6873f174f32189575d1a1ff9a2a6dd715763b621",
+  "ledger": 6277813,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "5c73ed9c",
+  ],
+  "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "state": [
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99844526522",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277813,
+                    "seq_time": "1797412719",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894216",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99844526522",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277809,
+                    "seq_time": "1797412699",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894215",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+    {
+      "after": {
+        "contract": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "durability": "persistent",
+        "ext": "v0",
+        "key": {
+          "vec": [
+            {
+              "symbol": "Balance",
+            },
+            {
+              "address": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+            },
+          ],
+        },
+        "val": {
+          "map": [
+            {
+              "key": {
+                "symbol": "amount",
+              },
+              "val": {
+                "i128": "250000000",
+              },
+            },
+            {
+              "key": {
+                "symbol": "authorized",
+              },
+              "val": {
+                "bool": true,
+              },
+            },
+            {
+              "key": {
+                "symbol": "clawback",
+              },
+              "val": {
+                "bool": false,
+              },
+            },
+          ],
+        },
+      },
+      "before": null,
+      "change": "created",
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "durability": "persistent",
+      "entryType": "contract_data",
+      "key": {
+        "contract": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "durability": "persistent",
+        "key": {
+          "vec": [
+            {
+              "symbol": "Balance",
+            },
+            {
+              "address": "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+            },
+          ],
+        },
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "key_hash": "94aacb845cafcf0d0291f4ccb4146c2a585be7128e514fdb40510ae0c46b0bbd",
+        "live_until_ledger_seq": 6796213,
+      },
+      "before": null,
+      "change": "created",
+      "entryType": "ttl",
+      "key": {
+        "key_hash": "94aacb845cafcf0d0291f4ccb4146c2a585be7128e514fdb40510ae0c46b0bbd",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "4750000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "5000000000",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "change": "updated",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "args": [
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU",
+        "250000000",
+      ],
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "calls": [],
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "functionName": "transfer",
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": null,
+      "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "summary": "Invoke transfer",
+      "type": "invoke_contract",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [
+    "Contract CB45LFQFPRCBVN7H6KBJWLFGOXMPTLLFPUDXQKZETLF4B6DGBPEKEMFU received DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH. Contracts hold asset balances in contract data, without a trustline.",
+  ],
+}
+`;
+
+exports[`recorded testnet transactions > sac-trust: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [
+    {
+      "address": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      "credentials": "source_account",
+      "invocation": {
+        "args": [
+          "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        ],
+        "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+        "functionName": "trust",
+        "subInvocations": [],
+        "type": "contract_fn",
+      },
+      "operationIndex": 0,
+      "signed": false,
+    },
+  ],
+  "balances": [],
+  "createdAt": 1797412724,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "11974",
+      "topics": [
+        "fee",
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-4805",
+      "topics": [
+        "fee",
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "7169",
+    "max": "1011874",
+    "resource": {
+      "charged": {
+        "nonRefundable": "7059",
+        "refundable": "10",
+        "rent": "0",
+      },
+      "diskReadBytes": 288,
+      "instructions": 214992,
+      "readOnlyEntries": 2,
+      "readWriteEntries": 2,
+      "resourceFee": "11874",
+      "writeBytes": 268,
+    },
+  },
+  "feeSource": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+  "hash": "f107d0095e90677630db2f1b174ef7ecb461b10a53f43c29c6549ffe2570e772",
+  "ledger": 6277814,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "fdfb189b",
+  ],
+  "source": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+  "state": [
+    {
+      "after": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "balance": "99999988026",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277814,
+                    "seq_time": "1797412724",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "balance": "99999988026",
+        "ext": "v0",
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894208",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+        "balance": "0",
+        "ext": "v0",
+        "flags": 1,
+        "limit": "9223372036854775807",
+      },
+      "before": null,
+      "change": "created",
+      "entryType": "trustline",
+      "key": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "asset": {
+          "credit_alphanum12": {
+            "asset_code": "DVUSD",
+            "issuer": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+          },
+        },
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "balance": "99999988026",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277814,
+                    "seq_time": "1797412724",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+        "balance": "99999988026",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277814,
+                    "seq_time": "1797412724",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "args": [
+        "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      ],
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "calls": [],
+      "contractId": "CCQJILJJDBY4UBTT2TXEFB7TXHYOLJ3BZXR7BDYTVY2BQFEMVRKOS7E7",
+      "functionName": "trust",
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": null,
+      "source": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      "summary": "Invoke trust",
+      "type": "invoke_contract",
+    },
+  ],
+  "successful": true,
+  "trustlines": [
+    {
+      "account": "GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2",
+      "asset": "DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "byContract": true,
+      "change": "created",
+    },
+  ],
+  "warnings": [
+    "A contract call created a DVUSD:GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH trustline for GAFUYM36EIFG26AVU65HEUN2U2E7KDORS2MQIGDMTFN7TFH57MMJXRR2 (CAP-0073), with no ChangeTrust operation.",
+  ],
+}
+`;
+
+exports[`recorded testnet transactions > signed-payload: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [
+    {
+      "after": "99844999400",
+      "asset": "native",
+      "before": "99854999400",
+      "delta": "-10000000",
+      "holder": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "source": "ledger",
+    },
+    {
+      "after": "100054999900",
+      "asset": "native",
+      "before": "100044999900",
+      "delta": "10000000",
+      "holder": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      "source": "ledger",
+    },
+  ],
+  "createdAt": 1797412699,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "100",
+      "topics": [
+        "fee",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "10000000",
+      "operationIndex": 0,
+      "topics": [
+        "transfer",
+        "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "native",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [
+    "PCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAEAAAAAQAUDINTKFBTQPO6ZZBETRNHMDWKRY7FYTRSV24PYDUICPMZ6IP3Q6VBA",
+  ],
+  "fee": {
+    "charged": "100",
+    "max": "1000",
+  },
+  "feeSource": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "hash": "4228cd10c0dde8d7313c43a71f37a91f06bb4f7b0f5c17125de32566c280b104",
+  "ledger": 6277809,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "5c73ed9c",
+    "15b691c1",
+  ],
+  "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+  "state": [
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99854999400",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277809,
+                    "seq_time": "1797412699",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894215",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99854999400",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277808,
+                    "seq_time": "1797412694",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894214",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+    },
+    {
+      "after": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99844999400",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277809,
+                    "seq_time": "1797412699",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894215",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+        "balance": "99854999400",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277809,
+                    "seq_time": "1797412699",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894215",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      },
+      "operationIndex": 0,
+    },
+    {
+      "after": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100054999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+        "balance": "100044999900",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277800,
+                    "seq_time": "1797412654",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 1,
+        "seq_num": "26962937100894209",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "operationIndex": 0,
+    },
+  ],
+  "steps": [
+    {
+      "details": {
+        "amount": "10000000",
+        "asset": "native",
+        "destination": "GCMFJFFKMUBRY7TDKLQIL6YNI4B7GUCFEZPRNAOK5ZM34KO2EZWAFJ4M",
+      },
+      "index": 0,
+      "kind": "classic",
+      "resultCode": "success",
+      "source": "GA6SYRNUM6IKIPMCH4EVU5HU2W5X64VEA65OQFTCUYJF5DK4OPWZYB5T",
+      "summary": "Pay 1 XLM to GCMF…FJ4M",
+      "type": "payment",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
+
+exports[`recorded testnet transactions > upload-wasm: matches the recorded hash and the decoded snapshot 1`] = `
+{
+  "auth": [],
+  "balances": [],
+  "createdAt": 1797412709,
+  "events": [
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "8659",
+      "topics": [
+        "fee",
+        "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+    {
+      "asset": "native",
+      "contractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+      "data": "-4818",
+      "topics": [
+        "fee",
+        "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      ],
+      "type": "contract",
+    },
+  ],
+  "extraSigners": [],
+  "fee": {
+    "charged": "3841",
+    "max": "1008559",
+    "resource": {
+      "charged": {
+        "nonRefundable": "3643",
+        "refundable": "98",
+        "rent": "0",
+      },
+      "diskReadBytes": 0,
+      "instructions": 1876543,
+      "readOnlyEntries": 1,
+      "readWriteEntries": 0,
+      "resourceFee": "8559",
+      "writeBytes": 0,
+    },
+  },
+  "feeSource": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+  "hash": "fd4f4e8787ce53e41df11ad39d212f958ce8300d78612fcd6afd294cc19039c6",
+  "ledger": 6277811,
+  "resultCode": "tx_success",
+  "signatureHints": [
+    "84b8c1b8",
+  ],
+  "source": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+  "state": [
+    {
+      "after": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "balance": "99999783955",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277811,
+                    "seq_time": "1797412709",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894211",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "before": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+        "balance": "99999783955",
+        "ext": {
+          "v1": {
+            "ext": {
+              "v2": {
+                "ext": {
+                  "v3": {
+                    "ext": "v0",
+                    "seq_ledger": 6277810,
+                    "seq_time": "1797412704",
+                  },
+                },
+                "num_sponsored": 0,
+                "num_sponsoring": 0,
+                "signer_sponsoring_i_ds": [],
+              },
+            },
+            "liabilities": {
+              "buying": "0",
+              "selling": "0",
+            },
+          },
+        },
+        "flags": 0,
+        "home_domain": "",
+        "inflation_dest": null,
+        "num_sub_entries": 0,
+        "seq_num": "26962937100894210",
+        "signers": [],
+        "thresholds": "01000000",
+      },
+      "change": "updated",
+      "entryType": "account",
+      "key": {
+        "account_id": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      },
+    },
+  ],
+  "steps": [
+    {
+      "args": [],
+      "calls": [],
+      "index": 0,
+      "kind": "contract",
+      "resultCode": "success",
+      "returnValue": "29ee7074580dd8f068901a7522229bb0f401ae9dbb29708293af3b96797e4896",
+      "source": "GBIWSPTSTQ7YM556DQ423CWRF5N3RLRUZKI6XLFWJQFXOVUEXDA3QICH",
+      "summary": "Upload contract Wasm",
+      "type": "upload_wasm",
+    },
+  ],
+  "successful": true,
+  "trustlines": [],
+  "warnings": [],
+}
+`;
